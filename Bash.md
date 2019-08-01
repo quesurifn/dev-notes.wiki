@@ -1,0 +1,1 @@
+- Finding files over 10M in Bash `sudo find / -type f -size +10M -exec ls -lh {} \;`
